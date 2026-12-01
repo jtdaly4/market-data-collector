@@ -1,186 +1,186 @@
 {
- "generated_at": 1796148317,
+ "generated_at": 1796151915,
  "assets": {
   "BTC": {
-   "close": 60438.91,
-   "funding_rate": 0.0,
-   "open_interest": 2253.919,
-   "basis": 0.00016535281867731207
+   "close": 60701.63,
+   "funding_rate": 1.713919140435996e-10,
+   "open_interest": 2270.8507,
+   "basis": 0.00021529262349536706
   },
   "ETH": {
-   "close": 1679.9,
-   "funding_rate": 1.802179833677006e-06,
-   "open_interest": 35454.3226,
-   "basis": 0.00020249907684239505
+   "close": 1688.34,
+   "funding_rate": 1.2328843572601132e-06,
+   "open_interest": 36014.4318,
+   "basis": 0.0002778615303667342
   },
   "SOL": {
-   "close": 73.03,
-   "funding_rate": 0.0,
-   "open_interest": 356541.731,
-   "basis": 0.0001164187404039861
+   "close": 73.63,
+   "funding_rate": 2.665815309195705e-07,
+   "open_interest": 356393.234,
+   "basis": 0.00028972204283824523
   },
   "XRP": {
-   "close": 0.9519,
+   "close": 0.9566,
    "funding_rate": 0.0,
-   "open_interest": 7837853.0,
-   "basis": -4.206718128855983e-05
+   "open_interest": 7868211.0,
+   "basis": -1.0418511611383777e-05
   },
   "DOGE": {
-   "close": 0.05896,
-   "funding_rate": -2.505418499410602e-08,
-   "open_interest": 21465825.0,
-   "basis": 6.787599056530519e-05
+   "close": 0.05917,
+   "funding_rate": 4.852025970227623e-09,
+   "open_interest": 21215148.0,
+   "basis": 6.741270055273462e-05
   },
   "ADA": {
-   "close": 0.15024,
-   "funding_rate": -1.4200599325862252e-08,
-   "open_interest": 10027469.0,
-   "basis": 0.00019986675549635074
+   "close": 0.15101,
+   "funding_rate": 1.1467709723540651e-05,
+   "open_interest": 10006961.0,
+   "basis": 0.0005276348766653261
   },
   "AVAX": {
-   "close": 6.576,
-   "funding_rate": -8.190963133331688e-08,
-   "open_interest": 247672.832,
+   "close": 6.597,
+   "funding_rate": 0.0,
+   "open_interest": 245959.942,
    "basis": 0.0
   },
   "LINK": {
-   "close": 9.116,
-   "funding_rate": 1.9263560613059744e-05,
-   "open_interest": 166394.17,
-   "basis": 0.000560254861034884
+   "close": 9.111,
+   "funding_rate": 3.5182900994157933e-05,
+   "open_interest": 167166.84,
+   "basis": 0.0005360933021158441
   },
   "DOT": {
-   "close": 0.6744,
-   "funding_rate": 1.0717346363023679e-08,
-   "open_interest": 961428.9,
-   "basis": 0.00014834594273844975
-  },
-  "LTC": {
-   "close": 43.222,
-   "funding_rate": -1.7297557586625508e-07,
-   "open_interest": 20779.59,
-   "basis": -0.00011590977583055284
-  },
-  "BCH": {
-   "close": 213.57,
-   "funding_rate": -1.7550332740319496e-05,
-   "open_interest": 2846.802,
-   "basis": -0.00018282821179939183
-  },
-  "NEAR": {
-   "close": 3.2772,
-   "funding_rate": 3.703489231998425e-07,
-   "open_interest": 561486.3,
-   "basis": 3.039698461905494e-05
-  },
-  "ATOM": {
-   "close": 1.198,
-   "funding_rate": -4.833958138024472e-05,
-   "open_interest": 274330.6,
-   "basis": -0.0003332777870354574
-  },
-  "UNI": {
-   "close": 4.9205,
-   "funding_rate": -3.0021815108102023e-09,
-   "open_interest": 241099.81,
-   "basis": 7.306188138397344e-05
-  },
-  "APT": {
-   "close": 0.3863,
-   "funding_rate": -8.176872191983068e-06,
-   "open_interest": 445184.3,
-   "basis": 0.0002588661661921939
-  },
-  "ARB": {
-   "close": 0.11699,
-   "funding_rate": -1.497382156465082e-05,
-   "open_interest": 1874261.1,
-   "basis": -0.00042651198498673114
-  },
-  "OP": {
-   "close": 0.07346,
-   "funding_rate": -1.5895786026726385e-06,
-   "open_interest": 594333.4,
+   "close": 0.6789,
+   "funding_rate": 5.605213019261712e-08,
+   "open_interest": 960881.6,
    "basis": 0.0
   },
-  "SUI": {
-   "close": 0.6799,
+  "LTC": {
+   "close": 43.431,
+   "funding_rate": -1.4310942032075164e-09,
+   "open_interest": 20842.87,
+   "basis": -0.00011483693155724754
+  },
+  "BCH": {
+   "close": 214.96,
+   "funding_rate": -2.251157465889825e-06,
+   "open_interest": 2812.038,
+   "basis": -0.00016738269262958844
+  },
+  "NEAR": {
+   "close": 3.2996,
+   "funding_rate": 1.1738349460038234e-08,
+   "open_interest": 557975.8,
+   "basis": 0.0002701729106628611
+  },
+  "ATOM": {
+   "close": 1.2055,
+   "funding_rate": -2.6015152863721455e-05,
+   "open_interest": 274212.9,
+   "basis": -0.0006591957811469281
+  },
+  "UNI": {
+   "close": 4.9394,
    "funding_rate": 0.0,
-   "open_interest": 1314600.1,
-   "basis": 0.00014675667742880685
+   "open_interest": 240700.39,
+   "basis": -3.6235385061417174e-05
+  },
+  "APT": {
+   "close": 0.3884,
+   "funding_rate": 1.5572794297604816e-06,
+   "open_interest": 453308.4,
+   "basis": 0.0
+  },
+  "ARB": {
+   "close": 0.11977,
+   "funding_rate": -3.3804054034603625e-06,
+   "open_interest": 1859946.2,
+   "basis": -0.0004943968358601732
+  },
+  "OP": {
+   "close": 0.07392,
+   "funding_rate": -2.000543203068114e-05,
+   "open_interest": 613732.0,
+   "basis": -0.0005392289026691611
+  },
+  "SUI": {
+   "close": 0.6828,
+   "funding_rate": 4.289676329257349e-07,
+   "open_interest": 1337481.5,
+   "basis": 0.00014566642388927746
   },
   "INJ": {
-   "close": 6.184,
-   "funding_rate": 8.406386317284673e-09,
-   "open_interest": 75398.8,
-   "basis": 0.00016126171163171788
+   "close": 6.262,
+   "funding_rate": 3.341620457719608e-06,
+   "open_interest": 75409.5,
+   "basis": 0.0002381973226621023
   },
   "AAVE": {
    "close": 97.84,
-   "funding_rate": 3.168938383315208e-07,
-   "open_interest": 9822.01,
-   "basis": 0.00020412329046740172
+   "funding_rate": 1.4490631901862851e-06,
+   "open_interest": 10138.21,
+   "basis": 0.00010123506782754724
   },
   "ENA": {
-   "close": 0.10795,
-   "funding_rate": 1.1281287549364803e-05,
-   "open_interest": 7014316.0,
-   "basis": 0.0005545286506468633
+   "close": 0.10923,
+   "funding_rate": 9.227377797068364e-06,
+   "open_interest": 7129148.0,
+   "basis": 0.00018152114721370596
   },
   "HBAR": {
-   "close": 0.05096,
-   "funding_rate": -6.843039757382698e-08,
-   "open_interest": 4928251.0,
+   "close": 0.05114,
+   "funding_rate": -1.2303913624298303e-07,
+   "open_interest": 5147145.0,
    "basis": 0.0
   },
   "ONDO": {
-   "close": 0.28385,
-   "funding_rate": -1.937496025909385e-05,
-   "open_interest": 1586425.0,
-   "basis": 0.0
+   "close": 0.28498,
+   "funding_rate": -2.091549246869846e-06,
+   "open_interest": 1731235.0,
+   "basis": -0.0003489183531055286
   },
   "PAXG": {
-   "close": 3591.13,
-   "funding_rate": 3.9845890464932495e-06,
-   "open_interest": 1671.0215,
-   "basis": 0.00022074361162779658
+   "close": 3601.18,
+   "funding_rate": 1.2158884446127336e-06,
+   "open_interest": 1671.4914,
+   "basis": 0.00014821816704047367
   },
   "PEPE": {
-   "close": 3.54e-06,
-   "funding_rate": -4.6787342072038275e-05,
-   "open_interest": 77735526.0,
-   "basis": -0.0005665722379604151
+   "close": 3.56e-06,
+   "funding_rate": -1.8816939934586633e-05,
+   "open_interest": 75930707.0,
+   "basis": -0.0002805836139168628
   },
   "SHIB": {
    "close": 3.69e-06,
-   "funding_rate": -1.426919886312317e-06,
-   "open_interest": 13542558.0,
-   "basis": 0.0
+   "funding_rate": -2.682127438665893e-06,
+   "open_interest": 14489106.0,
+   "basis": -0.0002702702702703061
   },
   "XLM": {
-   "close": 0.126111,
-   "funding_rate": -2.4885428953075286e-07,
-   "open_interest": 7857186.0,
-   "basis": 0.00023800079333599562
+   "close": 0.126299,
+   "funding_rate": 2.511617377518198e-06,
+   "open_interest": 7860196.0,
+   "basis": 0.00023704171934262205
   },
   "ZEC": {
-   "close": 852.12,
-   "funding_rate": 6.408842421641556e-07,
-   "open_interest": 3596.41,
-   "basis": 0.0002258095259813356
+   "close": 866.89,
+   "funding_rate": 1.165763051344758e-06,
+   "open_interest": 3036.598,
+   "basis": 1.9644332507284446e-05
   },
   "BNB": {
-   "close": 560.32
+   "close": 563.1
   },
   "HYPE": {
-   "close": 68.71
+   "close": 68.9
   },
   "COIN50": {
-   "funding_rate": 1.646403216839095e-05,
-   "open_interest": 655.428,
-   "basis": 0.0002646786360227724
+   "funding_rate": 2.611172242805929e-05,
+   "open_interest": 669.527,
+   "basis": 0.0002627430373093968
   }
  },
  "perp_feed_source": "deribit",
- "perp_mark_age_s": 1.536
+ "perp_mark_age_s": 1.318
 }
