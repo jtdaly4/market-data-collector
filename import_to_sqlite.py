@@ -3,9 +3,23 @@
 Fold the repo's daily CSVs into a local SQLite archive (market.db).
 
 Usage:  python3 import_to_sqlite.py [path/to/market.db]
-Default DB path: ../Radar/Hourly Radar/regime_engine/data/market.db
+Default DB path: ~/RegimeData/market.db
 Idempotent: INSERT OR IGNORE on (ts, product_id) primary keys — re-run anytime
 (e.g., after `git pull` in this repo) and only new rows land.
+
+CORRECTED 2026-12-21 by COLLECTOR (ORDER 161). The old default,
+"../Radar/Hourly Radar/regime_engine/data/market.db" relative to this
+script's own directory, assumed market-data-collector and the Radar repo
+are siblings under the same parent -- they are not (Radar lives under
+~/Desktop/2024/.../CoinLand/, this script under ~/CoinLandRepos/). Running
+this script with no argument silently created and filled a SECOND, orphan
+market.db at that wrong path (~/CoinLandRepos/Radar/Hourly Radar/
+regime_engine/data/market.db) instead of touching the real one -- found
+and removed the same wake it was created, before anything else could read
+it. ~/RegimeData/market.db IS the real one: hardlinked into the Radar
+repo's own regime_engine/data/market.db (same inode, confirmed via `stat
+-f %i`), and the same path health_loop.py already treats as authoritative
+(its own DB constant). Matching that here, not reinventing a third path.
 """
 
 import csv
@@ -15,8 +29,7 @@ import sqlite3
 import sys
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_DB = os.path.join(BASE, "..", "Radar", "Hourly Radar",
-                          "regime_engine", "data", "market.db")
+DEFAULT_DB = os.path.expanduser("~/RegimeData/market.db")
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS candles (
