@@ -85,7 +85,7 @@ def _marks_health(now):
     marks = d.get("marks") or {}
     ages = [e["venue_ts"] for e in marks.values() if e.get("venue_ts") is not None]
     last_ts = max(ages) if ages else None
-    return _freshness(last_ts, now, n_present=len(marks), n_expected=29,
+    return _freshness(last_ts, now, n_present=len(marks), n_expected=31,
                        last_write_ts=d.get("generated_at"))
 
 
@@ -96,7 +96,7 @@ def _funding_health(now):
     gen = d.get("generated_at")
     worst = d.get("worst_age_s")
     last_ts = (now - worst) if (gen and worst is not None) else gen
-    return _freshness(last_ts, now, n_present=d.get("n"), n_expected=29, last_write_ts=gen)
+    return _freshness(last_ts, now, n_present=d.get("n"), n_expected=31, last_write_ts=gen)
 
 
 def _spot_health(now):
@@ -160,7 +160,7 @@ def main():
         "generated_at": int(now),
         "marks": _marks_health(now),
         "funding": _funding_health(now),
-        "snapshots": _db_health(now, "perp_snapshots", 28),
+        "snapshots": _db_health(now, "perp_snapshots", 31),
         "spot": _spot_health(now),
         "archive": _archive_health(now),
         "liquidations": _db_health(now, "liquidations", None),
